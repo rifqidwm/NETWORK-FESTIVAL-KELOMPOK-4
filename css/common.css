@@ -46,7 +46,7 @@ body {
 body::before { content: ""; position: fixed; inset: 0; background: rgba(242, 236, 221, .62); pointer-events: none; z-index: 0; }
 body > * { position: relative; z-index: 1; }
 body.page-landing::before { display: none; }
-body.page-parity { background-image: url("../assets/bg/bg-parity.webp"); }
+body.page-parity, body.page-simple { background-image: url("../assets/bg/bg-parity.webp"); }
 body.page-checksum { background-image: url("../assets/bg/bg-checksum.webp"); }
 img { display: block; max-width: 100%; }
 b, strong { font-weight: 800; }
@@ -217,7 +217,7 @@ body.page-leave { animation: pageOut .22s ease-in forwards; }
 
 /* ---------- responsif ---------- */
 @media (max-width: 760px) {
-  body.page-landing, body.page-parity, body.page-checksum { background-image: none; }
+  body.page-landing, body.page-parity, body.page-simple, body.page-checksum { background-image: none; }
   body::before { display: none; }
   .wrap { padding: 14px 14px 36px; }
   .panel { padding: 18px; border-radius: 20px; }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kelompok 4 - Parity Check &amp; Checksum</title>
-  <meta name="description" content="Dua game singkat untuk memahami deteksi error: parity 2D dan internet checksum. Kelompok 4.">
+  <meta name="description" content="Tiga game singkat untuk memahami deteksi error: simple parity, parity 2D, dan internet checksum. Kelompok 4.">
   <link rel="preload" href="assets/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/landing.css">
@@ -37,15 +37,16 @@
         <div class="hero-text">
           <span class="eyebrow">Booth Kelompok 4</span>
           <h1>Data bisa rusak di jalan. <span class="hl">Bisakah kamu memperbaikinya?</span></h1>
-          <p class="lead">Dua game singkat tentang cara komputer mendeteksi data yang rusak. Masing-masing selesai dalam <b>2 sampai 3 menit</b>.</p>
+          <p class="lead">Tiga game singkat tentang cara komputer mendeteksi data yang rusak. Masing-masing selesai dalam <b>2 sampai 3 menit</b>.</p>
           <div class="hero-cta">
-            <a class="btn btn-primary btn-lg" href="parity.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Tic-Tac-Parity<span class="sub">Game parity 2D</span></span></a>
+            <a class="btn btn-primary btn-lg wide" href="simple-parity.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Gerbang Parity<span class="sub">Mulai dari sini: simple parity</span></span></a>
+            <a class="btn btn-lg" href="parity.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Tic-Tac-Parity<span class="sub">Game parity 2D</span></span></a>
             <a class="btn btn-lg" href="checksum.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Checkpoint Kurir<span class="sub">Game checksum</span></span></a>
           </div>
           <dl class="stats">
+            <div><dt>3</dt><dd>game deteksi error</dd></div>
             <div><dt>10</dt><dd>level parity 2D</dd></div>
-            <div><dt>2</dt><dd>misi checksum</dd></div>
-            <div><dt>11</dt><dd>halaman materi</dd></div>
+                        <div><dt>11</dt><dd>halaman materi</dd></div>
           </dl>
         </div>
         <div class="hero-art">
@@ -74,11 +75,25 @@
       <img class="side-deco sd2" src="assets/img/deco-gear.webp" alt="" aria-hidden="true">
       <div class="container">
         <div class="sec-head">
-          <span class="eyebrow center">2 game</span>
+          <span class="eyebrow center">3 game</span>
           <h2>Pilih game</h2>
-          <p class="muted">Mulai dari mana saja. Keduanya bisa dimainkan sendiri atau bergantian dengan teman.</p>
+          <p class="muted">Paling enak dimainkan berurutan: simple parity, parity 2D, lalu checksum. Semuanya bisa dimainkan sendiri atau bergantian dengan teman.</p>
         </div>
         <div class="game-grid">
+          <article class="game-card">
+            <div class="game-art art-mint"><div class="lamp-art" aria-hidden="true"><img class="on" src="assets/img/lamp-on.webp" alt=""><img src="assets/img/lamp-off.webp" alt=""><img class="on" src="assets/img/lamp-on.webp" alt=""><img class="on" src="assets/img/lamp-on.webp" alt=""><img src="assets/img/lamp-off.webp" alt=""><img src="assets/img/lamp-off.webp" alt=""><img class="on" src="assets/img/lamp-on.webp" alt=""><img class="par" src="assets/img/lamp-off.webp" alt=""></div></div>
+            <div class="game-body">
+              <p class="meta"><span>Simple parity</span><span>±2 menit</span><span>10 paket</span></p>
+              <h3>Gerbang Parity</h3>
+              <p class="muted">Paket data berupa deretan lampu: nyala = 1, mati = 0. Hitung lampu yang nyala, sesuai aturan genap atau ganjil, lalu tentukan paketnya benar atau error.</p>
+              <ul class="feat">
+                <li><img src="assets/img/ic-check.webp" alt="">Paket acak, tiap main soalnya beda</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Even parity dan odd parity</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Plot twist: 2 bit rusak yang lolos</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="simple-parity.html"><img src="assets/img/ic-play.webp" alt="">Mulai main</a>
+            </div>
+          </article>
           <article class="game-card">
             <div class="game-art art-coral"><img src="assets/img/card-parity.webp" alt=""></div>
             <div class="game-body">
@@ -204,6 +219,7 @@
           <h2>Siap jadi detektif data?</h2>
           <p>Pilih game, kalahkan noise, dan masukkan namamu ke papan peringkat.</p>
           <div class="cta-btns">
+            <a class="btn btn-lg" href="simple-parity.html"><img src="assets/img/lamp-on.webp" alt="">Gerbang Parity</a>
             <a class="btn btn-lg" href="parity.html"><img src="assets/img/token-x.webp" alt="">Tic-Tac-Parity</a>
             <a class="btn btn-lg" href="checksum.html"><img src="assets/img/box.webp" alt="">Checkpoint Kurir</a>
           </div>

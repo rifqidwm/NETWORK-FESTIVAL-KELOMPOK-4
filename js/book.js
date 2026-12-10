@@ -414,7 +414,8 @@
       '<span class="eyebrow">Bab 2</span><h2>Parity bit</h2>' +
       '<p>Pengirim menghitung jumlah bit 1, lalu menambah 1 bit di akhir supaya jumlahnya <b>genap</b> (even parity).</p>' +
       '<p><b class="mono">1011001</b> punya 4 bit 1, sudah genap, jadi bit parity-nya 0: <b class="mono">10110010</b>. Kalau 1 bit terbalik, jumlahnya jadi ganjil dan penerima tahu ada error.</p>' +
-      '<div class="inti"><b>Batasnya:</b> parity 1D tidak tahu letak error. Kalau 2 bit terbalik, jumlahnya genap lagi dan error lolos.</div>' },
+      '<p>Ada juga <b>odd parity</b>: bit parity dipilih supaya jumlah bit 1 <b>ganjil</b>. Data yang sama jadi <b class="mono">10110011</b> (5 bit 1). Pengirim dan penerima harus sepakat memakai aturan yang sama.</p>' +
+      '<div class="inti"><b>Batasnya:</b> parity 1D tidak tahu letak error. Kalau 2 bit terbalik, jumlahnya kembali sesuai aturan dan error lolos.</div>' },
     { ch: 'Bab 3 · Parity 2D', vis: 'parity2', html:
       '<span class="eyebrow">Bab 3</span><h2>Parity dua dimensi</h2>' +
       '<p>Bit disusun menjadi tabel. Setiap baris dan setiap kolom diberi bit parity sendiri. Pojok kanan bawah adalah parity dari parity.</p>' +
@@ -450,7 +451,7 @@
     { ch: 'Ringkasan', vis: 'summary', html:
       '<span class="eyebrow">Penutup</span><h2>Ringkasan</h2>' +
       '<ul class="pts"><li>Data adalah bit, dan noise bisa membaliknya.</li>' +
-      '<li><b>Parity</b> menambah bit supaya jumlah bit 1 genap. Versi 2D bisa memperbaiki 1 bit error.</li>' +
+      '<li><b>Parity</b> menambah bit supaya jumlah bit 1 genap (even) atau ganjil (odd). Versi 2D bisa memperbaiki 1 bit error.</li>' +
       '<li><b>Checksum</b> menjumlahkan word dengan carry diputar balik, lalu membalik semua bit. Penerima harus mendapat 0000.</li>' +
       '<li>Keduanya punya pola error yang bisa lolos.</li></ul>' +
       '<div class="inti">Sudah paham? Coba langsung di game.</div>' }

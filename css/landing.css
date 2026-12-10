@@ -66,13 +66,20 @@ section.band { scroll-margin-top: 76px; }
 .sd2 { width: 90px; right: 2%; top: 40px; animation-delay: -2s; }
 
 /* ---------- kartu game ---------- */
-.game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.game-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
 .game-card { position: relative; display: flex; flex-direction: column; background: var(--surface); border-radius: var(--r-lg); box-shadow: var(--shadow-clay); overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
 .game-card:hover { transform: translateY(-4px); box-shadow: 0 20px 36px rgba(46, 50, 96, .14), inset 0 -5px 0 rgba(46, 50, 96, .05), inset 0 3px 0 rgba(255, 255, 255, .8); }
 .game-art { position: relative; height: 240px; display: flex; align-items: center; justify-content: center; padding: 18px; overflow: hidden; }
 .game-art::before { content: ""; position: absolute; inset: 0; opacity: .7; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='3' cy='3' r='2' fill='%23FFFFFF'/%3E%3C/svg%3E"); }
 .art-coral { background: var(--coral-l); }
 .art-butter { background: var(--butter-l); }
+.art-mint { background: var(--mint-l); }
+.lamp-art { position: relative; display: flex; align-items: flex-end; gap: 5px; padding: 18px 12px 14px; transform: rotate(-3deg); background: var(--surface); border-radius: 18px; box-shadow: var(--shadow-clay); transition: transform .3s ease; }
+.game-art .lamp-art img { width: 30px; height: auto; transform: none; }
+.lamp-art .on { filter: drop-shadow(0 0 8px rgba(255, 201, 77, .9)); }
+.lamp-art .par { padding: 4px 3px; margin-left: 6px; background: var(--butter-l); border-radius: 8px; outline: 2px dashed var(--butter-d); outline-offset: 2px; }
+.game-card:hover .lamp-art { transform: scale(1.06) rotate(-1deg); }
+.hero-cta .btn.wide { grid-column: 1 / -1; }
 .game-art img { position: relative; max-width: 100%; max-height: 100%; width: auto; height: auto; transition: transform .3s ease; }
 .game-card:hover .game-art img { transform: scale(1.04) rotate(-1deg); }
 .game-body { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 26px; flex: 1; }
@@ -156,6 +163,7 @@ section.band { scroll-margin-top: 76px; }
 
 /* ---------- responsif ---------- */
 @media (max-width: 1100px) {
+  .game-grid { grid-template-columns: 1fr 1fr; }
   .side-deco { display: none; }
   .cta { grid-template-columns: 90px 1fr 90px; }
   .cta-deco { width: 90px; }
