@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelompok 4 - Parity Check &amp; Checksum</title>
+  <meta name="description" content="Dua game singkat untuk memahami deteksi error: parity 2D dan internet checksum. Kelompok 4.">
+  <link rel="preload" href="assets/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/book.css">
+</head>
+<body class="page-landing">
+  <header class="nav">
+    <div class="container nav-in">
+      <a class="brand" href="index.html" aria-label="Beranda Kelompok 4">
+        <img src="assets/img/deco-router.webp" alt="">
+        <span class="brand-txt"><b>Kelompok 4</b><small>Parity Check &amp; Checksum</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi">
+        <a class="nav-link" href="#game">Pilih Game</a>
+        <a class="nav-link" href="#konsep">Materi</a>
+        <a class="nav-link" href="#banding">Perbandingan</a>
+      </nav>
+      <div class="nav-right">
+        <button class="btn btn-sm snd" data-sound-toggle aria-pressed="true" title="Nyalakan/matikan suara (tombol M)"><span class="snd-label">Suara nyala</span></button>
+        <a class="btn btn-primary btn-sm nav-cta" href="#game">Main sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="band hero-band">
+      <div class="dots-bg" aria-hidden="true"></div>
+      <div class="container hero">
+        <div class="hero-text">
+          <span class="eyebrow">Booth Kelompok 4</span>
+          <h1>Data bisa rusak di jalan. <span class="hl">Bisakah kamu memperbaikinya?</span></h1>
+          <p class="lead">Dua game singkat tentang cara komputer mendeteksi data yang rusak. Masing-masing selesai dalam <b>2 sampai 3 menit</b>.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="parity.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Tic-Tac-Parity<span class="sub">Game parity 2D</span></span></a>
+            <a class="btn btn-lg" href="checksum.html"><img src="assets/img/ic-play.webp" alt=""><span class="txt">Checkpoint Kurir<span class="sub">Game checksum</span></span></a>
+          </div>
+          <dl class="stats">
+            <div><dt>10</dt><dd>level parity 2D</dd></div>
+            <div><dt>2</dt><dd>misi checksum</dd></div>
+            <div><dt>11</dt><dd>halaman materi</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art">
+          <span class="blob" aria-hidden="true"></span>
+          <img class="hero-img" src="assets/img/hero.webp" alt="Ilustrasi jaringan data berbentuk pulau mini">
+          <img class="fl f1" src="assets/img/token-x.webp" alt="" aria-hidden="true">
+          <img class="fl f2" src="assets/img/token-o.webp" alt="" aria-hidden="true">
+          <img class="fl f3" src="assets/img/noise.webp" alt="" aria-hidden="true">
+          <img class="fl f4" src="assets/img/star.webp" alt="" aria-hidden="true">
+          <img class="fl f5" src="assets/img/lamp-on.webp" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PITA BINER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>0110</span><img src="assets/img/token-x.webp" alt=""><span>1011</span><img src="assets/img/box.webp" alt=""><span>0101</span><img src="assets/img/token-o.webp" alt=""><span>1000</span><img src="assets/img/noise.webp" alt=""><span>1111</span><img src="assets/img/lamp-on.webp" alt=""><span>0000</span><img src="assets/img/deco-gear.webp" alt="">
+        <span>0110</span><img src="assets/img/token-x.webp" alt=""><span>1011</span><img src="assets/img/box.webp" alt=""><span>0101</span><img src="assets/img/token-o.webp" alt=""><span>1000</span><img src="assets/img/noise.webp" alt=""><span>1111</span><img src="assets/img/lamp-on.webp" alt=""><span>0000</span><img src="assets/img/deco-gear.webp" alt="">
+      </div>
+    </div>
+
+    <!-- ============ PILIH GAME ============ -->
+    <section class="band games-band" id="game">
+      <img class="side-deco sd1" src="assets/img/deco-cable.webp" alt="" aria-hidden="true">
+      <img class="side-deco sd2" src="assets/img/deco-gear.webp" alt="" aria-hidden="true">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow center">2 game</span>
+          <h2>Pilih game</h2>
+          <p class="muted">Mulai dari mana saja. Keduanya bisa dimainkan sendiri atau bergantian dengan teman.</p>
+        </div>
+        <div class="game-grid">
+          <article class="game-card">
+            <div class="game-art art-coral"><img src="assets/img/card-parity.webp" alt=""></div>
+            <div class="game-body">
+              <p class="meta"><span>Parity 2D</span><span>±3 menit</span><span>10 level</span></p>
+              <h3>Tic-Tac-Parity</h3>
+              <p class="muted">Data dikirim sebagai papan tic-tac-toe: X = 1, O = 0. Temukan kotak yang kena noise lewat baris dan kolom yang ganjil.</p>
+              <ul class="feat">
+                <li><img src="assets/img/ic-check.webp" alt="">Menemukan dan memperbaiki 1 bit rusak</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Mode buat soal untuk menantang teman</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Plot twist: error yang lolos parity</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="parity.html"><img src="assets/img/ic-play.webp" alt="">Mulai main</a>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-art art-butter"><img src="assets/img/card-checksum.webp" alt=""></div>
+            <div class="game-body">
+              <p class="meta"><span>Internet checksum</span><span>±3 menit</span><span>2 misi</span></p>
+              <h3>Checkpoint Kurir</h3>
+              <p class="muted">Kelola pabrik paket data. Buat checksum di Pabrik Pengirim, lalu periksa paket yang datang di Gerbang Penerima.</p>
+              <ul class="feat">
+                <li><img src="assets/img/ic-check.webp" alt="">Penjumlahan biner dengan carry diputar balik</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Balik semua bit jadi checksum</li>
+                <li><img src="assets/img/ic-check.webp" alt="">Papan peringkat untuk pengunjung</li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="checksum.html"><img src="assets/img/ic-play.webp" alt="">Mulai main</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MATERI (kartu membuka buku) ============ -->
+    <section class="band concept-band" id="konsep">
+      <div class="dots-bg soft" aria-hidden="true"></div>
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow center">Materi</span>
+          <h2>Pahami dulu konsepnya</h2>
+          <p class="muted">Klik salah satu bab. Kartunya terbuka menjadi buku materi lengkap dengan animasi.</p>
+        </div>
+        <div class="mgrid">
+          <button class="mcard" data-open-book="1">
+            <span class="m-no">01</span>
+            <span class="m-vis"><span class="m-row"><span class="bk">0</span><span class="bk one">1</span><span class="bk">0</span><span class="bk">0</span><span class="bk one">1</span><span class="bk">0</span><span class="bk">0</span><span class="bk hit">1</span></span></span>
+            <span class="m-title">Bit dan noise</span>
+            <span class="m-desc">Data adalah deretan bit. Satu bit terbalik bisa mengubah makna.</span>
+            <span class="m-go">Buka bab <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+          <button class="mcard" data-open-book="3">
+            <span class="m-no">02</span>
+            <span class="m-vis"><span class="m-row"><span class="bk one">1</span><span class="bk">0</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk">0</span><span class="bk">0</span><span class="bk one">1</span><span class="bk par">0</span></span></span>
+            <span class="m-title">Parity bit</span>
+            <span class="m-desc">Tambah 1 bit supaya jumlah bit 1 selalu genap.</span>
+            <span class="m-go">Buka bab <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+          <button class="mcard" data-open-book="4">
+            <span class="m-no">03</span>
+            <span class="m-vis"><span class="m-grid"><span class="bk one">1</span><span class="bk">0</span><span class="bk one">1</span><span class="bk par">0</span><span class="bk">0</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk par">0</span><span class="bk one">1</span><span class="bk">0</span><span class="bk">0</span><span class="bk one par">1</span><span class="bk par">0</span><span class="bk one par">1</span><span class="bk par">0</span><span class="bk one par">1</span></span></span>
+            <span class="m-title">Parity 2D</span>
+            <span class="m-desc">Parity per baris dan kolom: error 1 bit bisa ditemukan dan diperbaiki.</span>
+            <span class="m-go">Buka bab <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+          <button class="mcard" data-open-book="6">
+            <span class="m-no">04</span>
+            <span class="m-vis"><span class="m-row"><span class="bk">0</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk one">1</span><span class="m-arrow"></span><span class="bk one par">1</span><span class="bk par">0</span><span class="bk par">0</span><span class="bk par">0</span></span></span>
+            <span class="m-title">Checksum</span>
+            <span class="m-desc">Jumlahkan word, putar balik carry, lalu balik semua bit.</span>
+            <span class="m-go">Buka bab <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+          <button class="mcard" data-open-book="8">
+            <span class="m-no">05</span>
+            <span class="m-vis"><span class="m-row"><span class="bk one">1</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk one">1</span><span class="m-arrow"></span><span class="bk ok">0</span><span class="bk ok">0</span><span class="bk ok">0</span><span class="bk ok">0</span></span></span>
+            <span class="m-title">Pemeriksaan dan kelemahan</span>
+            <span class="m-desc">Penerima harus mendapat 0000. Ada pola error yang tetap lolos.</span>
+            <span class="m-go">Buka bab <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+          <button class="mcard lead-card" data-open-book="0">
+            <span class="m-no">11 halaman</span>
+            <span class="m-title big">Baca buku dari awal</span>
+            <span class="m-desc">Semua bab berurutan, kira-kira 5 menit. Balik halaman dengan tombol atau panah keyboard.</span>
+            <span class="m-go">Buka buku <img src="assets/img/ic-back.webp" alt="" class="flip-x"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERBANDINGAN ============ -->
+    <section class="band compare-band" id="banding">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow center">Perbandingan</span>
+          <h2>Parity 2D vs Checksum</h2>
+        </div>
+        <div class="cmp-grid">
+          <div class="cmp-card coral">
+            <div class="cmp-head"><span class="cmp-bits"><span class="bk one">1</span><span class="bk">0</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk one par">1</span></span><h3>Parity 2D</h3></div>
+            <dl>
+              <dt>Cara kerja</dt><dd>Tambah 1 bit di tiap baris dan kolom supaya jumlah bit 1 selalu genap.</dd>
+              <dt>Bisa memperbaiki?</dt><dd><b>Ya</b>, untuk 1 bit rusak: letaknya di perpotongan baris dan kolom yang ganjil.</dd>
+              <dt>Kelemahan</dt><dd>4 bit rusak yang membentuk sudut persegi saling menutupi, jadi lolos.</dd>
+              <dt>Dipakai di</dt><dd>Versi 1D di komunikasi serial dan memori. Versi 2D jadi contoh dasar kode koreksi error.</dd>
+            </dl>
+          </div>
+          <div class="cmp-card butter">
+            <div class="cmp-head"><span class="cmp-bits"><span class="bk">0</span><span class="bk one">1</span><span class="bk one">1</span><span class="bk one">1</span><span class="m-arrow"></span><span class="bk one par">1</span><span class="bk par">0</span><span class="bk par">0</span><span class="bk par">0</span></span><h3>Checksum</h3></div>
+            <dl>
+              <dt>Cara kerja</dt><dd>Jumlahkan semua word, putar balik carry, lalu balik semua bit hasilnya.</dd>
+              <dt>Bisa memperbaiki?</dt><dd><b>Tidak</b>, hanya mendeteksi. Paket rusak dibuang lalu dikirim ulang.</dd>
+              <dt>Kelemahan</dt><dd>Urutan word tertukar, atau bit terbalik yang saling menutupi, tidak mengubah jumlah.</dd>
+              <dt>Dipakai di</dt><dd>Header IPv4, TCP, dan UDP (word 16 bit).</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AJAKAN ============ -->
+    <section class="band cta-band">
+      <div class="container cta">
+        <img class="cta-deco l" src="assets/img/magnifier.webp" alt="" aria-hidden="true">
+        <div class="cta-text">
+          <h2>Siap jadi detektif data?</h2>
+          <p>Pilih game, kalahkan noise, dan masukkan namamu ke papan peringkat.</p>
+          <div class="cta-btns">
+            <a class="btn btn-lg" href="parity.html"><img src="assets/img/token-x.webp" alt="">Tic-Tac-Parity</a>
+            <a class="btn btn-lg" href="checksum.html"><img src="assets/img/box.webp" alt="">Checkpoint Kurir</a>
+          </div>
+        </div>
+        <img class="cta-deco r" src="assets/img/trophy.webp" alt="" aria-hidden="true">
+      </div>
+    </section>
+  </main>
+
+  <footer class="band foot-band">
+    <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V18C120 4 240 4 360 18S600 32 720 18 960 4 1080 18 1320 32 1440 18V40Z"/></svg>
+    <div class="container foot">
+      <span class="foot-brand"><img src="assets/img/deco-router.webp" alt=""><span><b>Kelompok 4</b> · Parity Check &amp; Checksum</span></span>
+      <span class="foot-note">Game edukasi deteksi error</span>
+    </div>
+  </footer>
+
+  <script src="js/ui.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>
